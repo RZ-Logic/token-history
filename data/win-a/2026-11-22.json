@@ -1,47 +1,63 @@
 {
-  "ccusageVersion": "20.0.51",
-  "collectedAt": "2026-11-23T02:31:18Z",
+  "ccusageVersion": "20.1.1",
+  "collectedAt": "2026-11-24T02:31:35Z",
   "date": "2026-11-22",
   "host": "win-a",
   "sources": {
     "claude": {
-      "cacheCreation": 9896850,
-      "cacheRead": 351229452,
-      "costUSD": 169.45048,
-      "input": 2724,
+      "cacheCreation": 18330169,
+      "cacheRead": 559437519,
+      "costUSD": 289.093699,
+      "input": 4714,
       "models": {
+        "claude-fable-5-2": {
+          "cacheCreation": 658128,
+          "cacheRead": 16072798,
+          "costUSD": 17.325184,
+          "input": 138,
+          "output": 188206,
+          "total": 16919270
+        },
         "claude-opus-5-5": {
-          "cacheCreation": 9896850,
-          "cacheRead": 351229452,
-          "costUSD": 169.45048,
-          "input": 2724,
-          "output": 1708786,
-          "total": 362837812
+          "cacheCreation": 17514153,
+          "cacheRead": 542546084,
+          "costUSD": 271.135124,
+          "input": 4562,
+          "output": 2774883,
+          "total": 562839682
+        },
+        "claude-sonnet-5-5": {
+          "cacheCreation": 157888,
+          "cacheRead": 818637,
+          "costUSD": 0.633392,
+          "input": 14,
+          "output": 15678,
+          "total": 992217
         }
       },
-      "output": 1708786,
-      "total": 362837812
+      "output": 2978767,
+      "total": 580751169
     },
     "codex": {
       "cacheCreation": 0,
-      "cacheRead": 3109120,
-      "costUSD": 1.196308,
-      "input": 268578,
+      "cacheRead": 3139072,
+      "costUSD": 1.274561,
+      "input": 299067,
       "models": {
         "gpt-6.2-sol": {
           "cacheCreation": 0,
-          "cacheRead": 3109120,
-          "input": 268578,
-          "output": 34824,
-          "reasoningOutput": 21973,
-          "total": 3412522
+          "cacheRead": 3139072,
+          "input": 299067,
+          "output": 36252,
+          "reasoningOutput": 23232,
+          "total": 3474391
         }
       },
-      "output": 34824,
-      "reasoningOutput": 21973,
-      "total": 3412522
+      "output": 36252,
+      "reasoningOutput": 23232,
+      "total": 3474391
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "America/Toronto"
 }
