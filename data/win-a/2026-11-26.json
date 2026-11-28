@@ -1,14 +1,14 @@
 {
   "ccusageVersion": "20.1.2",
-  "collectedAt": "2026-11-27T02:31:27Z",
+  "collectedAt": "2026-11-28T02:31:23Z",
   "date": "2026-11-26",
   "host": "win-a",
   "sources": {
     "claude": {
-      "cacheCreation": 14769555,
-      "cacheRead": 420690936,
-      "costUSD": 193.502112,
-      "input": 3495,
+      "cacheCreation": 18858502,
+      "cacheRead": 546004833,
+      "costUSD": 243.036165,
+      "input": 4485,
       "models": {
         "claude-fable-5-2": {
           "cacheCreation": 329503,
@@ -19,26 +19,45 @@
           "total": 3143418
         },
         "claude-opus-5-5": {
-          "cacheCreation": 9556814,
-          "cacheRead": 161602492,
-          "costUSD": 130.306832,
-          "input": 1518,
-          "output": 1963431,
-          "total": 173124255
+          "cacheCreation": 11749164,
+          "cacheRead": 210084353,
+          "costUSD": 162.354074,
+          "input": 1900,
+          "output": 2448547,
+          "total": 224283964
         },
         "claude-sonnet-5-5": {
-          "cacheCreation": 4883238,
-          "cacheRead": 256413686,
-          "costUSD": 51.822704,
-          "input": 1955,
-          "output": 1396933,
-          "total": 262695812
+          "cacheCreation": 6779835,
+          "cacheRead": 333245722,
+          "costUSD": 69.309516,
+          "input": 2563,
+          "output": 1903023,
+          "total": 341931143
         }
       },
-      "output": 3499499,
-      "total": 438963485
+      "output": 4490705,
+      "total": 569358525
+    },
+    "codex": {
+      "cacheCreation": 0,
+      "cacheRead": 843264,
+      "costUSD": 1.278349,
+      "input": 265469,
+      "models": {
+        "gpt-6.2-sol": {
+          "cacheCreation": 0,
+          "cacheRead": 843264,
+          "input": 265469,
+          "output": 3188,
+          "reasoningOutput": 1612,
+          "total": 1111921
+        }
+      },
+      "output": 3188,
+      "reasoningOutput": 1612,
+      "total": 1111921
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "America/Toronto"
 }
