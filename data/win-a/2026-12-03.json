@@ -1,0 +1,72 @@
+{
+  "ccusageVersion": "20.1.2",
+  "collectedAt": "2026-12-04T02:31:52Z",
+  "date": "2026-12-03",
+  "host": "win-a",
+  "sources": {
+    "claude": {
+      "cacheCreation": 32671751,
+      "cacheRead": 670811515,
+      "costUSD": 419.65942,
+      "input": 10822,
+      "models": {
+        "claude-fable-5-2": {
+          "cacheCreation": 550044,
+          "cacheRead": 3821089,
+          "costUSD": 9.949106,
+          "input": 78,
+          "output": 9589,
+          "total": 4380800
+        },
+        "claude-opus-5-5": {
+          "cacheCreation": 31931881,
+          "cacheRead": 666287567,
+          "costUSD": 408.801204,
+          "input": 10734,
+          "output": 5142887,
+          "total": 703373069
+        },
+        "claude-sonnet-5-5": {
+          "cacheCreation": 189826,
+          "cacheRead": 702859,
+          "costUSD": 0.90911,
+          "input": 10,
+          "output": 7950,
+          "total": 900645
+        }
+      },
+      "output": 5160426,
+      "total": 708654514
+    },
+    "codex": {
+      "cacheCreation": 0,
+      "cacheRead": 58829312,
+      "costUSD": 16.144539,
+      "input": 2532389,
+      "models": {
+        "gpt-5.6-luna": {
+          "cacheCreation": 0,
+          "cacheRead": 131072,
+          "input": 100421,
+          "modelNameIsFallback": true,
+          "output": 1353,
+          "reasoningOutput": 864,
+          "total": 232846
+        },
+        "gpt-6.2-sol": {
+          "cacheCreation": 0,
+          "cacheRead": 58698240,
+          "input": 2431968,
+          "output": 212546,
+          "reasoningOutput": 101724,
+          "total": 61342754
+        }
+      },
+      "output": 213899,
+      "reasoningOutput": 102588,
+      "total": 61575600
+    }
+  },
+  "status": "partial",
+  "timezone": "America/Toronto"
+}
