@@ -1,30 +1,30 @@
 {
-  "ccusageVersion": "20.1.2",
-  "collectedAt": "2026-12-09T02:31:36Z",
+  "ccusageVersion": "20.1.3",
+  "collectedAt": "2026-12-10T02:31:23Z",
   "date": "2026-12-08",
   "host": "win-a",
   "sources": {
     "claude": {
-      "cacheCreation": 39151888,
-      "cacheRead": 947511603,
-      "costUSD": 152.715922,
-      "input": 11642,
+      "cacheCreation": 39477563,
+      "cacheRead": 959286860,
+      "costUSD": 154.361424,
+      "input": 11746,
       "models": {
         "claude-haiku-5-5": {
-          "cacheCreation": 35670296,
-          "cacheRead": 838919891,
-          "costUSD": 96.553165,
-          "input": 10204,
-          "output": 17250865,
-          "total": 891851256
+          "cacheCreation": 35987203,
+          "cacheRead": 849582487,
+          "costUSD": 97.85611,
+          "input": 10288,
+          "output": 17440605,
+          "total": 903020583
         },
         "claude-opus-5-5": {
-          "cacheCreation": 3301646,
-          "cacheRead": 107882080,
-          "costUSD": 55.295142,
-          "input": 1424,
-          "output": 438470,
-          "total": 111623620
+          "cacheCreation": 3310414,
+          "cacheRead": 108994741,
+          "costUSD": 55.637698,
+          "input": 1444,
+          "output": 440960,
+          "total": 112747559
         },
         "claude-sonnet-5-5": {
           "cacheCreation": 179946,
@@ -35,8 +35,8 @@
           "total": 897276
         }
       },
-      "output": 17697019,
-      "total": 1004372152
+      "output": 17889249,
+      "total": 1016665418
     },
     "codex": {
       "cacheCreation": 0,
@@ -67,6 +67,6 @@
       "total": 18742262
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "America/Toronto"
 }
