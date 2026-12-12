@@ -1,6 +1,6 @@
 {
   "ccusageVersion": "20.1.3",
-  "collectedAt": "2026-12-11T02:31:36Z",
+  "collectedAt": "2026-12-12T02:31:47Z",
   "date": "2026-12-09",
   "host": "win-a",
   "sources": {
@@ -32,9 +32,9 @@
     },
     "codex": {
       "cacheCreation": 0,
-      "cacheRead": 88294528,
-      "costUSD": 25.782175,
-      "input": 4406801,
+      "cacheRead": 84557824,
+      "costUSD": 24.809016,
+      "input": 4156617,
       "models": {
         "gpt-5.6-luna": {
           "cacheCreation": 0,
@@ -47,16 +47,16 @@
         },
         "gpt-6.2-sol": {
           "cacheCreation": 0,
-          "cacheRead": 87753472,
-          "input": 4162045,
-          "output": 385542,
-          "reasoningOutput": 96038,
-          "total": 92301059
+          "cacheRead": 84016768,
+          "input": 3911861,
+          "output": 375630,
+          "reasoningOutput": 95569,
+          "total": 88304259
         }
       },
-      "output": 387633,
-      "reasoningOutput": 97301,
-      "total": 93088962
+      "output": 377721,
+      "reasoningOutput": 96832,
+      "total": 89092162
     }
   },
   "status": "final",
