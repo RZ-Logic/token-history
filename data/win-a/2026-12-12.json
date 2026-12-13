@@ -1,0 +1,88 @@
+{
+  "ccusageVersion": "20.1.3",
+  "collectedAt": "2026-12-13T02:32:24Z",
+  "date": "2026-12-12",
+  "host": "win-a",
+  "sources": {
+    "claude": {
+      "cacheCreation": 25776907,
+      "cacheRead": 634334561,
+      "costUSD": 240.112197,
+      "input": 6102,
+      "models": {
+        "claude-fable-5-2": {
+          "cacheCreation": 557869,
+          "cacheRead": 18477745,
+          "costUSD": 14.767879,
+          "input": 140,
+          "output": 137313,
+          "total": 19173067
+        },
+        "claude-haiku-5-5": {
+          "cacheCreation": 7247326,
+          "cacheRead": 121133928,
+          "costUSD": 18.680254,
+          "input": 1226,
+          "output": 3423387,
+          "total": 131805867
+        },
+        "claude-opus-5-5": {
+          "cacheCreation": 10012900,
+          "cacheRead": 202375669,
+          "costUSD": 136.172422,
+          "input": 2136,
+          "output": 1572209,
+          "total": 213962914
+        },
+        "claude-sonnet-5-5": {
+          "cacheCreation": 7958812,
+          "cacheRead": 292347219,
+          "costUSD": 70.491642,
+          "input": 2600,
+          "output": 2135469,
+          "total": 302444100
+        }
+      },
+      "output": 7268378,
+      "total": 667385948
+    },
+    "codex": {
+      "cacheCreation": 0,
+      "cacheRead": 101218816,
+      "costUSD": 73.423344,
+      "input": 3363212,
+      "models": {
+        "gpt-5.6-luna": {
+          "cacheCreation": 0,
+          "cacheRead": 1502208,
+          "input": 427336,
+          "modelNameIsFallback": true,
+          "output": 4389,
+          "reasoningOutput": 1648,
+          "total": 1933933
+        },
+        "gpt-6.2-sol": {
+          "cacheCreation": 0,
+          "cacheRead": 6225792,
+          "input": 312238,
+          "output": 54908,
+          "reasoningOutput": 13639,
+          "total": 6592938
+        },
+        "gpt-6.3-astra": {
+          "cacheCreation": 0,
+          "cacheRead": 93490816,
+          "input": 2623638,
+          "output": 328025,
+          "reasoningOutput": 38869,
+          "total": 96442479
+        }
+      },
+      "output": 387322,
+      "reasoningOutput": 54156,
+      "total": 104969350
+    }
+  },
+  "status": "partial",
+  "timezone": "America/Toronto"
+}
