@@ -1,14 +1,14 @@
 {
   "ccusageVersion": "20.1.4",
-  "collectedAt": "2026-12-21T02:31:53Z",
+  "collectedAt": "2026-12-22T02:32:20Z",
   "date": "2026-12-19",
   "host": "win-a",
   "sources": {
     "claude": {
-      "cacheCreation": 15775616,
-      "cacheRead": 220282150,
-      "costUSD": 163.441276,
-      "input": 2440,
+      "cacheCreation": 15615816,
+      "cacheRead": 220000190,
+      "costUSD": 162.735178,
+      "input": 2434,
       "models": {
         "claude-fable-5-2": {
           "cacheCreation": 1392073,
@@ -27,16 +27,16 @@
           "total": 140406117
         },
         "claude-sonnet-5-5": {
-          "cacheCreation": 6435640,
-          "cacheRead": 70460587,
-          "costUSD": 32.827126,
-          "input": 766,
-          "output": 817373,
-          "total": 77714366
+          "cacheCreation": 6275840,
+          "cacheRead": 70178627,
+          "costUSD": 32.121028,
+          "input": 760,
+          "output": 813504,
+          "total": 77268731
         }
       },
-      "output": 2415049,
-      "total": 238475255
+      "output": 2411180,
+      "total": 238029620
     },
     "codex": {
       "cacheCreation": 0,
