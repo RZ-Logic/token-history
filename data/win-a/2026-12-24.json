@@ -1,42 +1,50 @@
 {
   "ccusageVersion": "20.1.4",
-  "collectedAt": "2026-12-25T02:32:48Z",
+  "collectedAt": "2026-12-26T02:32:42Z",
   "date": "2026-12-24",
   "host": "win-a",
   "sources": {
     "claude": {
-      "cacheCreation": 90046152,
-      "cacheRead": 2052228727,
-      "costUSD": 953.694582,
-      "input": 18696,
+      "cacheCreation": 97195578,
+      "cacheRead": 2169496834,
+      "costUSD": 1042.369434,
+      "input": 19940,
       "models": {
         "claude-fable-5-2": {
-          "cacheCreation": 382237,
-          "cacheRead": 458021,
-          "costUSD": 6.2697,
-          "input": 8,
-          "output": 1556,
-          "total": 841822
+          "cacheCreation": 863902,
+          "cacheRead": 7765186,
+          "costUSD": 14.689871,
+          "input": 94,
+          "output": 55091,
+          "total": 8684273
+        },
+        "claude-haiku-5-5": {
+          "cacheCreation": 530269,
+          "cacheRead": 14037928,
+          "costUSD": 0.762333,
+          "input": 284,
+          "output": 56024,
+          "total": 14624505
         },
         "claude-opus-5-6": {
-          "cacheCreation": 59042168,
-          "cacheRead": 843060205,
-          "costUSD": 685.359231,
-          "input": 7604,
-          "output": 7270979,
-          "total": 909380956
+          "cacheCreation": 64152344,
+          "cacheRead": 930405267,
+          "costUSD": 760.268896,
+          "input": 8364,
+          "output": 8384327,
+          "total": 1002950302
         },
         "claude-sonnet-5-6": {
-          "cacheCreation": 30621747,
-          "cacheRead": 1208710501,
-          "costUSD": 262.065651,
-          "input": 11084,
-          "output": 6424632,
-          "total": 1245767964
+          "cacheCreation": 31649063,
+          "cacheRead": 1217288453,
+          "costUSD": 266.648333,
+          "input": 11198,
+          "output": 6508848,
+          "total": 1255457562
         }
       },
-      "output": 13697167,
-      "total": 2155990742
+      "output": 15004290,
+      "total": 2281716642
     },
     "codex": {
       "cacheCreation": 0,
@@ -67,6 +75,6 @@
       "total": 475554989
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "America/Toronto"
 }
