@@ -1,22 +1,22 @@
 {
-  "ccusageVersion": "20.1.5",
-  "collectedAt": "2026-12-29T02:31:26Z",
+  "ccusageVersion": "20.1.7",
+  "collectedAt": "2026-12-30T02:31:31Z",
   "date": "2026-12-28",
   "host": "win-a",
   "sources": {
     "claude": {
-      "cacheCreation": 9624001,
-      "cacheRead": 136251876,
-      "costUSD": 71.945477,
-      "input": 1338,
+      "cacheCreation": 12666754,
+      "cacheRead": 171910671,
+      "costUSD": 110.038653,
+      "input": 1660,
       "models": {
         "claude-opus-5-6": {
-          "cacheCreation": 3996794,
-          "cacheRead": 40233392,
-          "costUSD": 41.126369,
-          "input": 432,
-          "output": 345458,
-          "total": 44576076
+          "cacheCreation": 7039547,
+          "cacheRead": 75892187,
+          "costUSD": 79.219545,
+          "input": 754,
+          "output": 763037,
+          "total": 83695525
         },
         "claude-sonnet-5-6": {
           "cacheCreation": 5627207,
@@ -27,14 +27,14 @@
           "total": 102361340
         }
       },
-      "output": 1060201,
-      "total": 146937416
+      "output": 1477780,
+      "total": 186056865
     },
     "codex": {
       "cacheCreation": 0,
-      "cacheRead": 52108294,
-      "costUSD": 49.861813,
-      "input": 2818473,
+      "cacheRead": 57324204,
+      "costUSD": 53.624825,
+      "input": 2987879,
       "models": {
         "gpt-5.6-luna": {
           "cacheCreation": 0,
@@ -47,18 +47,18 @@
         },
         "gpt-6.3-astra": {
           "cacheCreation": 0,
-          "cacheRead": 51938904,
-          "input": 2759249,
-          "output": 174904,
-          "reasoningOutput": 38806,
-          "total": 54873057
+          "cacheRead": 57154814,
+          "input": 2928655,
+          "output": 182939,
+          "reasoningOutput": 39016,
+          "total": 60266408
         }
       },
-      "output": 175626,
-      "reasoningOutput": 39132,
-      "total": 55102393
+      "output": 183661,
+      "reasoningOutput": 39342,
+      "total": 60495744
     }
   },
-  "status": "partial",
+  "status": "final",
   "timezone": "America/Toronto"
 }
