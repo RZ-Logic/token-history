@@ -1,0 +1,80 @@
+{
+  "ccusageVersion": "20.1.8",
+  "collectedAt": "2027-01-01T02:31:44Z",
+  "date": "2026-12-31",
+  "host": "win-a",
+  "sources": {
+    "claude": {
+      "cacheCreation": 227280631,
+      "cacheRead": 1498952893,
+      "costUSD": 1587.920205,
+      "input": 19578,
+      "models": {
+        "claude-fable-5-2": {
+          "cacheCreation": 4494759,
+          "cacheRead": 132060717,
+          "costUSD": 142.397149,
+          "input": 1122,
+          "output": 1345136,
+          "total": 137901734
+        },
+        "claude-haiku-5-5": {
+          "cacheCreation": 15208759,
+          "cacheRead": 61251018,
+          "costUSD": 8.094901,
+          "input": 1592,
+          "output": 1305609,
+          "total": 77766978
+        },
+        "claude-opus-5-6": {
+          "cacheCreation": 172054620,
+          "cacheRead": 1161001071,
+          "costUSD": 1321.785831,
+          "input": 14118,
+          "output": 11011546,
+          "total": 1344081355
+        },
+        "claude-sonnet-5-6": {
+          "cacheCreation": 35522493,
+          "cacheRead": 144640087,
+          "costUSD": 115.642323,
+          "input": 2746,
+          "output": 1236659,
+          "total": 181401985
+        }
+      },
+      "output": 14898950,
+      "total": 1741152052
+    },
+    "codex": {
+      "cacheCreation": 0,
+      "cacheRead": 1215476637,
+      "costUSD": 626.552729,
+      "input": 15851159,
+      "models": {
+        "gpt-5.6-luna": {
+          "cacheCreation": 0,
+          "cacheRead": 77976728,
+          "input": 5169472,
+          "modelNameIsFallback": true,
+          "output": 56634,
+          "reasoningOutput": 16928,
+          "total": 83202834
+        },
+        "gpt-6.3-astra": {
+          "cacheCreation": 0,
+          "cacheRead": 1137499909,
+          "input": 10681687,
+          "output": 2085947,
+          "reasoningOutput": 219766,
+          "total": 1150267543
+        }
+      },
+      "output": 2142581,
+      "reasoningOutput": 236694,
+      "total": 1233470377
+    }
+  },
+  "status": "partial",
+  "timezone": "America/Toronto"
+}

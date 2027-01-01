@@ -1,9 +1,9 @@
 {
-  "ccusageVersion": "20.1.7",
+  "ccusageVersion": "20.1.8",
   "earliest_date": "2026-05-08",
   "host": "win-a",
-  "last_success_at": "2026-12-31T02:31:31Z",
-  "last_success_date": "2026-12-30",
-  "latest_date": "2026-12-30",
+  "last_success_at": "2027-01-01T02:31:44Z",
+  "last_success_date": "2026-12-31",
+  "latest_date": "2026-12-31",
   "timezone": "America/Toronto"
 }
